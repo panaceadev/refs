@@ -106,6 +106,7 @@ al() {
 
 alias ga="git add ."
 alias gc="git commit"
+alias gfetch="git fetch --all --prune"
 gm() {
     git commit -m "$*"
 }
