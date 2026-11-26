@@ -159,11 +159,13 @@ ping -c 20 github.com # Linux, WSL, macOS
 ## WSL
 
 ```powershell
+# List installed distributions and their WSL versions
 wsl -l -v
 
-wsl --shutdown
-wsl --terminate Ubuntu-24.04
+wsl --shutdown # all distributions
+wsl --terminate Ubuntu-24.04 # only one
 
+# Update WSL
 wsl --update
 ```
 
